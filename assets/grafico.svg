@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="sans-serif">
+<rect width="760" height="320" fill="#0b1020"/>
+<text x="28" y="40" fill="#eef2ff" font-size="22" font-weight="700">ARA 1876 — Emissions t/day</text>
+<text x="28" y="84" fill="#aab6d3" font-size="15">Car</text>
+<rect x="240" y="64" width="430.0" height="26" rx="13" fill="#4ade80"/>
+<text x="680.0" y="84" fill="#eef2ff" font-size="15">61.0</text>
+<text x="28" y="130" fill="#aab6d3" font-size="15">Bus</text>
+<rect x="240" y="110" width="89.7" height="26" rx="13" fill="#4ade80"/>
+<text x="339.7" y="130" fill="#eef2ff" font-size="15">12.7</text>
+<text x="28" y="176" fill="#aab6d3" font-size="15">Metro</text>
+<rect x="240" y="156" width="60.8" height="26" rx="13" fill="#4ade80"/>
+<text x="310.8" y="176" fill="#eef2ff" font-size="15">8.6</text>
+<text x="28" y="222" fill="#aab6d3" font-size="15">Bike</text>
+<rect x="240" y="202" width="4.0" height="26" rx="13" fill="#4ade80"/>
+<text x="254.0" y="222" fill="#eef2ff" font-size="15">0.0</text>
+<text x="28" y="268" fill="#aab6d3" font-size="15">Walk</text>
+<rect x="240" y="248" width="4.0" height="26" rx="13" fill="#4ade80"/>
+<text x="254.0" y="268" fill="#eef2ff" font-size="15">0.0</text>
+</svg>
