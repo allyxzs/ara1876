@@ -1,0 +1,50 @@
+{
+  "shift_pct": 20,
+  "modes": [
+    {
+      "name": "Car",
+      "trips": 42000,
+      "avg_km": 8.5,
+      "speed_kmh": 24,
+      "space_m2": 12.5,
+      "co2_g_pkm": 171,
+      "cost_per_trip": 9.8
+    },
+    {
+      "name": "Bus",
+      "trips": 26000,
+      "avg_km": 7.2,
+      "speed_kmh": 17,
+      "space_m2": 1.8,
+      "co2_g_pkm": 68,
+      "cost_per_trip": 4.4
+    },
+    {
+      "name": "Metro",
+      "trips": 31000,
+      "avg_km": 9.6,
+      "speed_kmh": 34,
+      "space_m2": 0.9,
+      "co2_g_pkm": 29,
+      "cost_per_trip": 4.4
+    },
+    {
+      "name": "Bike",
+      "trips": 12000,
+      "avg_km": 3.4,
+      "speed_kmh": 15,
+      "space_m2": 1.2,
+      "co2_g_pkm": 0,
+      "cost_per_trip": 0.6
+    },
+    {
+      "name": "Walk",
+      "trips": 18000,
+      "avg_km": 1.1,
+      "speed_kmh": 4.8,
+      "space_m2": 0.8,
+      "co2_g_pkm": 0,
+      "cost_per_trip": 0
+    }
+  ]
+}
